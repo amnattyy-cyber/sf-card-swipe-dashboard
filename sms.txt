@@ -1,14 +1,12 @@
 Dashboard Analysis: การเสียบบัตร SF+
 · สัปดาห์ WK48 (23 พ.ย.–29 พ.ย. 2026)
-มีข้อมูลการเสียบบัตรเฉพาะวันที่ 23-28 พ.ย. (เหลืออีก 1 วันในสัปดาห์)
-เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 106/159 สาขา (66.7%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
+มีข้อมูลการเสียบบัตรครบทั้ง 7 วัน (ผลสรุปสัปดาห์)
+เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 120/159 สาขา (75.5%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
 
-⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 28 สาขา
+⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 23 สาขา
 เสียบแล้ว 0 วัน · ต้องเสียบเพิ่ม 2 วัน
 [BMA II - South West] 1 สาขา
 - Lotus's Bangpakok
-[BMA IV - South East] 1 สาขา
-- Lotus's Phatthanakan
 [UPC - Central Northeast] 1 สาขา
 - Lotus's Chiangyuen Mahasarakham
 [UPC - Lower North] 2 สาขา
@@ -16,14 +14,11 @@ Dashboard Analysis: การเสียบบัตร SF+
 - Robinson Mae Sot
 [UPC - Lower Northeast] 1 สาขา
 - Lotus's Buayai Nakhonratchasima
-[UPC - Upper North] 5 สาขา
+[UPC - Upper North] 3 สาขา
 - Lotus's Chiangkham Phayao
 - Lotus's Fang Chiangmai
-- Lotus's Jomthong Chiangmai
 - Lotus's Phayao
-- Maya Chiangmai
-[UPC - Upper Northeast] 7 สาขา
-- Big C Phangkhon Sakonnakhon
+[UPC - Upper Northeast] 6 สาขา
 - Central Plaza Udonthani
 - Lotus's Kalasin
 - Lotus's Nongruea  Khonkaen
@@ -37,48 +32,35 @@ Dashboard Analysis: การเสียบบัตร SF+
 - Lotus's Khok Samrong Lopburi
 - Robinson Lopburi
 - The Walk Nakornsawan
-[UPC - East] 3 สาขา
+[UPC - East] 2 สาขา
 - South Pattaya
-- Terminal 21 Pattaya
 - Trad
 [UPC - West] 1 สาขา
 - Central Nakhonpathom
 
-⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 25 สาขา (ไม่รวมกลุ่มด้านบน)
+⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 16 สาขา (ไม่รวมกลุ่มด้านบน)
 [BMA II - South West] 2 สาขา
 - Central Rama 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Central Rama 2 (H): เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA III - North East] 1 สาขา
-- Fashion Island: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA V - Central] 1 สาขา
-- Central World 4Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Central Northeast] 3 สาขา
-- Khamcha-I Mukdahan: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[BMA IV - South East] 1 สาขา
+- Lotus's Phatthanakan: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[UPC - Central Northeast] 1 สาขา
 - Lotus's Det Udom Ubonratchathani: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Phonthong Roiet: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Lower Northeast] 5 สาขา
-- Big C Chaiyaphum: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Prasat Surin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Satuek Buriram: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[UPC - Lower Northeast] 1 สาขา
 - Lotus's Thatum Surin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Sikhoraphum Surin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Upper North] 1 สาขา
+[UPC - Upper North] 3 สาขา
 - Big C Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- Lotus's Jomthong Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- Maya Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [UPC - Upper Northeast] 2 สาขา
-- Asawann Shopping Complex Nongkhai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Big C Banphai Khon Kaen: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Central] 1 สาขา
-- Lotus's Keangkoi Saraburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - East] 2 สาขา
-- Central Chanthaburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- True shop Central Plaza Si Racha: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Lower South] 1 สาขา
-- Central Plaza Nakhonsithammarat: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- Big C Phangkhon Sakonnakhon: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[UPC - East] 1 สาขา
+- Terminal 21 Pattaya: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [UPC - Upper South] 2 สาขา
 - Central Krabi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Ranong: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - West] 4 สาขา
+[UPC - West] 3 สาขา
 - Lotus's Nakhonpathom: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Samchuk Suphanburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Sampran Nakhonpathom: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's U-Thong Suphanburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
