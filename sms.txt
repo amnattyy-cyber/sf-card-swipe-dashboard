@@ -1,17 +1,16 @@
 Dashboard Analysis: การเสียบบัตร SF+
 · สัปดาห์ WK50 (7 ธ.ค.–13 ธ.ค. 2026)
-มีข้อมูลการเสียบบัตรเฉพาะวันที่ 7-12 ธ.ค. (เหลืออีก 1 วันในสัปดาห์)
-เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 113/159 สาขา (71.1%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
+มีข้อมูลการเสียบบัตรครบทั้ง 7 วัน (ผลสรุปสัปดาห์)
+เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 127/159 สาขา (79.9%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
 
-⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 17 สาขา
+⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 16 สาขา
 เสียบแล้ว 0 วัน · ต้องเสียบเพิ่ม 2 วัน
 [UPC - Lower Northeast] 2 สาขา
 - Khon Buri Nakhonratchasima
 - Lotus's Buayai Nakhonratchasima
-[UPC - Upper North] 3 สาขา
+[UPC - Upper North] 2 สาขา
 - Big C Chiangmai
 - Lotus's Phayao
-- Maya Chiangmai
 [UPC - Upper Northeast] 4 สาขา
 - Asawann Phonphisai Nong Khai
 - Big C Banphai Khon Kaen
@@ -29,15 +28,9 @@ Dashboard Analysis: การเสียบบัตร SF+
 - Central Nakhonpathom
 - Lotus's Samchuk Suphanburi
 
-⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 29 สาขา (ไม่รวมกลุ่มด้านบน)
+⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 16 สาขา (ไม่รวมกลุ่มด้านบน)
 [BMA II - South West] 1 สาขา
 - Central Rama 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA V - Central] 2 สาขา
-- Central World 4Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Station Lotus's Rama 4: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Central Northeast] 2 สาขา
-- Khamcha-I Mukdahan: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Chiangyuen Mahasarakham: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [UPC - Lower North] 1 สาขา
 - Robinson Khamphaengphet: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [UPC - Lower Northeast] 7 สาขา
@@ -49,23 +42,13 @@ Dashboard Analysis: การเสียบบัตร SF+
 - Nongbunmak Nakhonratchasima: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Pakthongchai Nakhonratchasima: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [UPC - Upper North] 4 สาขา
-- Central Lampang: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Chiangkham Phayao: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Fang Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Ruamchok Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Upper Northeast] 6 สาขา
-- Big C Khonkaen 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Big C Phangkhon Sakonnakhon: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Buengkan: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Lotus's Kalasin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- Maya Chiangmai: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[UPC - Upper Northeast] 1 สาขา
 - UD Town Udonthani: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Wangsaphung Loei: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Central] 2 สาขา
+[UPC - Central] 1 สาขา
 - Lotus's Bang Pa-In Ayudhaya: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- True shop Central Ayutthaya: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - East] 3 สาขา
+[UPC - East] 1 สาขา
 - Central Chanthaburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Central Chonburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Chonburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[UPC - Lower South] 1 สาขา
-- Central Plaza Nakhonsithammarat: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
