@@ -1,49 +1,28 @@
 Dashboard Analysis: การเสียบบัตร SF+ · BMA
 · สัปดาห์ WK51 (14 ธ.ค.–20 ธ.ค. 2026)
-มีข้อมูลการเสียบบัตรเฉพาะวันที่ 14-15 ธ.ค. (เหลืออีก 5 วันในสัปดาห์)
-เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 13/44 สาขา (29.5%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
+มีข้อมูลการเสียบบัตรเฉพาะวันที่ 14-17 ธ.ค. (เหลืออีก 3 วันในสัปดาห์)
+เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 32/44 สาขา (72.7%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
 
-⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 14 สาขา
+⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 4 สาขา
 เสียบแล้ว 0 วัน · ต้องเสียบเพิ่ม 2 วัน
-[BMA I - North West] 3 สาขา
-- Big C Sukhapibal 5
-- Lotus's Nakhon In
-- Wongsawang Town Center
-[BMA II - South West] 5 สาขา
-- Central Rama 2
-- Central Rama 2 (H)
-- Lotus's Bangpakok
+[BMA II - South West] 1 สาขา
 - Seacon Bangkae
-- The Mall Bangkae 2Fl.
-[BMA IV - South East] 3 สาขา
-- Lotus's Bangna-trad
+[BMA IV - South East] 2 สาขา
 - Mega Bangna
 - The Mall Bangkapi
-[BMA V - Central] 3 สาขา
-- Central Festival East Ville
+[BMA V - Central] 1 สาขา
 - Central Rama 9
-- Terminal 21
 
-⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 17 สาขา (ไม่รวมกลุ่มด้านบน)
-[BMA I - North West] 5 สาขา
-- Big C Chaengwattana: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Big C Sainoi Nonthaburi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Central Plaza Ramindra 1FL.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Central Westville: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Robinson Srisaman: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA II - South West] 1 สาขา
-- Central Pinklao 3Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA III - North East] 2 สาขา
-- Lotus's Sukhapibal 3: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 8 สาขา (ไม่รวมกลุ่มด้านบน)
+[BMA II - South West] 3 สาขา
+- Central Rama 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- Lotus's Bangpakok: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+- The Mall Bangkae 2Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[BMA III - North East] 1 สาขา
 - iPlace Latkrabang: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [BMA IV - South East] 2 สาขา
+- Lotus's Bangna-trad: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Paradise Park Srinakarin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Seacon Square 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA V - Central] 7 สาขา
-- Central World 4Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Fortune Town 1Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[BMA V - Central] 2 สาขา
+- Central Festival East Ville: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Kiosk Lotus's Ramindra: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Mahboon Krong 4Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Makro Sri Ayutthaya: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Station Lotus's Rama 4: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- at Chamchuri Square 1: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
