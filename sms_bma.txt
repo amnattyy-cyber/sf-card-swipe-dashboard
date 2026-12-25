@@ -1,7 +1,7 @@
 Dashboard Analysis: การเสียบบัตร SF+ · BMA
 · สัปดาห์ WK52 (21 ธ.ค.–27 ธ.ค. 2026)
-มีข้อมูลการเสียบบัตรเฉพาะวันที่ 21-23 ธ.ค. (เหลืออีก 4 วันในสัปดาห์)
-เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 21/44 สาขา (47.7%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
+มีข้อมูลการเสียบบัตรเฉพาะวันที่ 21-24 ธ.ค. (เหลืออีก 3 วันในสัปดาห์)
+เฉพาะร้าน Focus SF+ (Y) · ผ่านเกณฑ์แล้ว 28/44 สาขา (63.6%) · เกณฑ์ผ่าน = เสียบบัตร 2 วัน/week ขึ้นไป
 
 ⚠ รายชื่อร้าน Focus SF+ ที่มีความเสี่ยงสูง (ยังไม่เสียบบัตรเลย) 3 สาขา
 เสียบแล้ว 0 วัน · ต้องเสียบเพิ่ม 2 วัน
@@ -11,29 +11,22 @@ Dashboard Analysis: การเสียบบัตร SF+ · BMA
 - Lotus's Bangna-trad
 - Lotus's Phatthanakan
 
-⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 20 สาขา (ไม่รวมกลุ่มด้านบน)
+⚠ ร้าน Focus SF+ ที่ยังไม่ผ่านเกณฑ์ (Not Pass) ในสัปดาห์นี้ 13 สาขา (ไม่รวมกลุ่มด้านบน)
 [BMA I - North West] 3 สาขา
 - Central West Gate: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Central Westville: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Wongsawang Town Center: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA II - South West] 6 สาขา
-- Central Pinklao 3Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Central Rama 2: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[BMA II - South West] 3 สาขา
 - Central Rama 2 (H): เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Lotus's Bangpakok: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Seacon Bangkae: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- The Mall Thapra: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 [BMA III - North East] 1 สาขา
 - Fashion Island: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA IV - South East] 3 สาขา
-- Mega Bangna: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
+[BMA IV - South East] 2 สาขา
 - Paradise Park Srinakarin: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - The Mall Bangkapi: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-[BMA V - Central] 7 สาขา
+[BMA V - Central] 4 สาขา
 - Central Festival East Ville: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Central Rama 3: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Central Rama 9: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - Fortune Town 1Fl.: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Kiosk Lotus's Ramindra: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
-- Makro Sri Ayutthaya: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
 - at Chamchuri Square 1: เสียบ 1 วัน ต้องเสียบเพิ่ม 1 วัน
